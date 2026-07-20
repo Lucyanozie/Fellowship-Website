@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>House Of David Missions</title>
+
+  <link href="./output.css" rel="stylesheet">
+
+  <!-- FIXED SWIPER LINK -->
+  <link 
+    rel="stylesheet" 
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+</head>
+
+<body class="overflow-x-hidden bg-white text-slate-800 font-sans">
+
+  <!-- HEADER -->
+
+  <header class="shadow-md bg-white/95 backdrop-blur-md sticky top-0 z-50 transition-all duration-300 relative">
+    <div class="max-w-7xl mx-auto flex justify-between items-center py-5 px-6">
+      <div class="flex items-center gap-3 group cursor-pointer">
+        <img src="images/logo.png" width="50" alt="House Of David Logo" class="transition duration-500 group-hover:rotate-6 group-hover:scale-110" />
+        <span class="font-serif font-bold text-xl tracking-wide text-slate-900">House Of David</span>
+      </div>
+      <div id="menu-btn" class="flex items-center justify-center sm:hidden cursor-pointer text-3xl hover:text-blue-600 transition duration-300 text-slate-700">
+        <i class="ri-menu-3-line"></i>
+      </div>
+      <div class="hidden sm:flex gap-6 items-center">
+        <ul class="flex gap-5 font-medium text-slate-700">
+          <li><a href="index.html" class="text-blue-600 font-semibold transition duration-300 hover:scale-105 inline-block">Home</a></li>
+          <li><a href="sermons.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Sermons</a></li>
+          <li><a href="events.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Events</a></li>
+          <li><a href="prayer.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Prayer</a></li>
+          <li><a href="blog.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Blog</a></li>
+          <li><a href="giving.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Giving</a></li>
+        </ul>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden sm:hidden absolute top-full left-0 w-full bg-white border-t border-slate-100 shadow-lg z-40 transition-all duration-500">
+      <ul class="flex flex-col gap-5 p-6 text-center font-medium text-slate-700">
+        <li><a href="index.html" class="text-blue-600 font-semibold">Home</a></li>
+        <li><a href="sermons.html" class="hover:text-blue-600 transition">Sermons</a></li>
+        <li><a href="events.html" class="hover:text-blue-600 transition">Events</a></li>
+        <li><a href="prayer.html" class="hover:text-blue-600 transition">Prayer</a></li>
+        <li><a href="blog.html" class="hover:text-blue-600 transition">Blog</a></li>
+        <li><a href="giving.html" class="hover:text-blue-600 transition">Giving</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="bg-white">
+
+    <!-- FIRST SECTION : HERO -->
+
+    <section class="relative h-screen overflow-hidden">
+
+      <div class="h-screen bg-cover bg-center inset-0">
+
+        <!-- VIDEO -->
+
+        <video 
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="metadata"
+          class="w-full absolute top-0 inset-0 h-full object-cover scale-105"
+        >
+
+          <source 
+            src="/4k/mixkit-church-surrounded-by-trees-on-a-sunny-day-33935-hd-ready.mp4" 
+            type="video/mp4"
+          >
+
+        </video>
+
+        <!-- DARK OVERLAY -->
+
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-900/45 to-slate-950/75"></div>
+
+        <!-- HERO CONTENT -->
+
+        <div class="relative flex flex-col items-center text-center z-30 justify-center h-full px-6">
+
+          <p class="uppercase tracking-[6px] text-amber-400 text-sm font-semibold mb-6">
+            House Of David Missions
+          </p>
+
+          <h1 class="font-serif text-4xl sm:text-6xl lg:text-[5.5rem] text-white tracking-wide mb-6 leading-tight">
+
+            <span id="typewriter"></span>
+          </h1>
+
+          <p class="text-lg sm:text-2xl text-slate-200 mb-10 max-w-3xl leading-relaxed">
+
+            We believe in the power of prayer. Join us as we seek God's guidance and blessings.
+
+          </p>
+
+          <a 
+            href="prayer.html" 
+            class="bg-white text-slate-900 py-4 px-10 rounded-full hover:bg-slate-100 transition duration-300 uppercase font-semibold text-sm tracking-wide hover:scale-105 shadow-lg hover:shadow-2xl"
+          >
+
+            Pray Now
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SECOND SECTION : WELCOME -->
+
+    <section class="bg-grey-200 py-24 px-4 md:px-16">
+
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-8">
+
+        <div class="bg-white p-10 md:p-12 text-center rounded-2xl shadow-2xl transition duration-500 hover:-translate-y-2 flex-1">
+
+          <p class="uppercase tracking-[4px] text-blue-600 text-xs font-semibold mb-4">
+            Welcome
+          </p>
+
+          <h2 class="font-serif text-2xl md:text-3xl font-bold mb-5 text-slate-900 leading-snug">
+
+            House Of David Missions: Where Men Are Made
+
+          </h2>
+
+          <p class="text-slate-600 leading-relaxed">
+
+            We are a body of Christ charged with the mandate of Rebirthing the Apostolic and to set young men and women on fire for Christ through Prayers and The Word Of God.
+
+          </p>
+
+        </div>
+
+        <div class="bg-blue-600 p-10 md:p-12 text-center text-white rounded-2xl shadow-2xl transition duration-500 hover:-translate-y-2 flex-1">
+
+          <p class="uppercase tracking-[4px] text-amber-400 text-xs font-semibold mb-4">
+            Gather With Us
+          </p>
+
+          <h2 class="font-serif text-2xl md:text-3xl font-bold mb-5 leading-snug">
+
+            Our Meetings
+
+          </h2>
+
+          <p class="leading-relaxed text-blue-50">
+
+            While our fellowship meetings are mainly conducted online, God has graciously enabled us to establish House of David Missions Prayer Cells across various universities, including UNEC, AE-FUNAI, University on the Niger, Evangel University, and COOU Igbariam.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- THIRD SECTION : CARDS -->
+
+    <section class="max-w-6xl mx-auto py-24 px-6">
+
+      <div class="text-center mb-14">
+        <p class="uppercase tracking-[4px] text-blue-600 text-xs font-semibold mb-4">Explore</p>
+        <h2 class="font-serif text-3xl md:text-4xl text-slate-900">Get Involved With Us</h2>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-2 gap-8">
+
+        <!-- CARD 1 -->
+
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition duration-500">
+
+          <img 
+            src="images/worship.png" 
+            alt="Worship Image" 
+            class="w-full h-56 object-cover transition duration-700 group-hover:scale-110"
+          >
+
+          <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/55 transition duration-500 flex items-center justify-center text-white font-serif text-2xl tracking-wide">
+
+            Service Times
+
+          </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition duration-500">
+          <a href="verse.html" target="_top" class="block">
+
+
+
+            <img 
+              src="images/bible.png"
+              alt="Bible Image" 
+              class="w-full h-56 object-cover transition duration-700 group-hover:scale-110"
+            >
+
+            <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/55 transition duration-500 flex items-center justify-center text-white font-serif text-2xl tracking-wide">
+
+              Verse Of The Day
+
+            </div>
+          </a>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition duration-500">
+
+          <img 
+            src="images/baptism.png" 
+            alt="Testimony Image" 
+            class="w-full h-56 object-cover transition duration-700 group-hover:scale-110"
+          >
+
+          <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/55 transition duration-500 flex items-center justify-center text-white font-serif text-2xl tracking-wide">
+
+            Sessions
+
+          </div>
+
+        </div>
+
+        <!-- CARD 4 -->
+
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition duration-500">
+
+          <img 
+            src="images/mission.png" 
+            alt="Event Image" 
+            class="w-full h-56 object-cover transition duration-700 group-hover:scale-110"
+          >
+
+          <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/55 transition duration-500 flex items-center justify-center text-white font-serif text-2xl tracking-wide">
+
+            Events
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- MISSION SECTION -->
+
+    <section class="py-28 bg-gradient-to-b from-slate-50 to-white">
+
+      <div
+        class="max-w-5xl mx-auto bg-white/80 backdrop-blur-md border border-slate-100 rounded-[40px] shadow-2xl px-8 md:px-16 py-16 text-center hover:-translate-y-2 transition duration-500"
+      >
+
+        <!-- TOP LABEL -->
+
+        <p
+          class="uppercase tracking-[6px] text-blue-700 text-sm font-semibold mb-5"
+        >
+          Our Mission
+        </p>
+
+        <!-- HEADING -->
+
+        <h2
+          class="text-4xl md:text-6xl leading-tight font-serif text-slate-900 mb-8"
+        >
+          Connecting Hearts
+          <span class="text-blue-700">
+            To Faith
+          </span>
+          And Purpose
+        </h2>
+
+        <!-- DECORATIVE LINE -->
+
+        <div
+          class="w-24 h-1 bg-amber-400 mx-auto mb-8 rounded-full"
+        ></div>
+
+        <!-- TEXT -->
+
+        <p
+          class="text-slate-600 text-lg leading-9 max-w-3xl mx-auto mb-10"
+        >
+          Our mission is to help people encounter Christ,
+          grow spiritually through God's Word,
+          and become part of a strong community
+          rooted in prayer, worship, and discipleship.
+        </p>
+
+        <!-- BUTTON -->
+
+        <a
+          href="sermons.html"
+          class="inline-flex items-center gap-3 bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-full tracking-[3px] uppercase text-sm transition duration-300 hover:scale-105 shadow-lg"
+        >
+
+          Learn More
+
+          <i class="ri-arrow-right-line text-lg"></i>
+
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- LATEST SERMON SECTION -->
+
+    <section class="py-28 px-6 bg-white">
+
+      <div
+        class="max-w-7xl mx-auto grid lg:grid-cols-2 overflow-hidden rounded-[40px] shadow-2xl bg-white"
+      >
+
+        <!-- IMAGE SIDE -->
+
+        <div class="relative group overflow-hidden">
+
+          <img
+            src="images/bible.png"
+            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+          >
+
+          <!-- OVERLAY -->
+
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-900/20 to-transparent"
+          ></div>
+
+          <!-- PLAY BUTTON -->
+
+          <div
+            class="absolute inset-0 flex items-center justify-center"
+          >
+
+            <a
+              href="https://youtu.be/vtgDDoPKMAM"
+              target="_blank"
+              class="w-24 h-24 rounded-full bg-white/20 backdrop-blur-md border border-white/20 flex items-center justify-center hover:scale-110 transition duration-300"
+            >
+
+              <i class="ri-play-fill text-white text-5xl ml-1"></i>
+
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- TEXT SIDE -->
+
+        <div
+          class="bg-gradient-to-r from-blue-600 to-blue-700 text-white flex flex-col justify-center p-10 md:p-20"
+        >
+
+          <p
+            class="uppercase tracking-[6px] text-amber-400 text-sm mb-6 font-semibold"
+          >
+            Latest Sermon
+          </p>
+
+          <h2
+            class="text-4xl md:text-5xl font-serif leading-tight mb-8"
+          >
+            Growing Through
+            God's Word
+          </h2>
+
+          <div
+            class="w-20 h-1 bg-amber-400 rounded-full mb-8"
+          ></div>
+
+          <p
+            class="text-blue-50 leading-9 text-lg mb-10"
+          >
+            Discover biblical truths that strengthen
+            your relationship with Christ and guide
+            you into deeper spiritual growth,
+            wisdom, and purpose.
+          </p>
+
+          <!-- BUTTONS -->
+
+          <div class="flex flex-wrap gap-5">
+
+            <a
+              href="https://youtu.be/vtgDDoPKMAM"
+              target="_blank"
+              class="bg-white text-slate-900 px-8 py-4 rounded-full font-semibold hover:scale-105 hover:bg-slate-100 transition duration-300"
+            >
+              Watch Sermon
+            </a>
+
+            <a
+              href="sermons.html"
+              class="border border-white/30 px-8 py-4 rounded-full hover:bg-white hover:text-slate-900 transition duration-300 font-medium"
+            >
+              Explore More
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="bg-gradient-to-r from-blue-600 to-blue-700 text-white pt-20 pb-8">
+
+  <div class="max-w-7xl mx-auto px-8">
+
+    <!-- TOP FOOTER -->
+    <div class="grid md:grid-cols-4 gap-14 border-b border-white/10 pb-16">
+
+      <!-- BRAND -->
+      <div>
+
+        <div class="flex items-center gap-3 mb-6">
+
+          <img src="images/logo.png" class="w-12" alt="logo">
+
+          <h2 class="font-serif text-2xl font-bold">
+            House Of David
+          </h2>
+
+        </div>
+
+        <p class="text-blue-50 leading-8 mb-6">
+          Raising believers grounded in prayer, worship,
+          and the Word of God through fellowship,
+          discipleship, and kingdom service.
+        </p>
+
+        <!-- SOCIALS -->
+        <div class="flex gap-4">
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-instagram-line text-amber-400" ></i>
+
+          </a>
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-youtube-line text-amber-400"></i>
+
+          </a>
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-facebook-circle-line text-amber-400"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Quick Links
+        </h3>
+
+        <ul class="space-y-4 text-blue-50">
+
+          <li>
+            <a href="index.html" class="hover:text-white transition">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="sermons.html" class="hover:text-white transition">
+              Sermons
+            </a>
+          </li>
+
+          <li>
+            <a href="events.html" class="hover:text-white transition">
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a href="prayer.html" class="hover:text-white transition">
+              Prayer Requests
+            </a>
+          </li>
+
+          <li>
+            <a href="giving.html" class="hover:text-white transition">
+              Giving
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Contact Us
+        </h3>
+
+        <div class="space-y-5 text-blue-50">
+
+          <div class="flex gap-4">
+
+            <i class="ri-map-pin-line text-xl text-amber-400"></i>
+
+            <p>
+              Ebonyi State, Nigeria
+            </p>
+
+          </div>
+
+          <div class="flex gap-4">
+
+            <i class="ri-phone-line text-xl text-amber-400"></i>
+
+            <p>
+              +234 800 000 0000
+            </p>
+
+          </div>
+
+          <div class="flex gap-4">
+
+            <i class="ri-mail-line text-xl text-amber-400"></i>
+
+            <p>
+              info@houseofdavid.org
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Stay Connected
+        </h3>
+
+        <p class="text-blue-50 mb-6 leading-7">
+          Subscribe to receive updates,
+          devotionals, and latest sermons.
+        </p>
+
+        <form id="newsletter-form" class="space-y-4">
+
+    <input
+        id="newsletter-email"
+        type="email"
+        placeholder="Enter your email"
+        class="w-full p-4 rounded-2xl bg-white/10 border border-white/10 text-white placeholder:text-blue-100 focus:outline-none focus:ring-2 focus:ring-amber-400"
+    >
+
+    <button
+        type="submit"
+        class="w-full bg-white hover:bg-slate-100 hover:scale-105 text-slate-900 transition py-4 rounded-full font-semibold tracking-wide">
+
+        SUBSCRIBE
+
+    </button>
+
+</form>
+
+<p id="newsletter-message" class="text-center mt-4 text-sm"></p>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM BAR -->
+
+    <div class="flex flex-col md:flex-row justify-between items-center pt-8 text-blue-50 text-sm">
+
+      <p>
+        © 2026 House Of David. All rights reserved.
+      </p>
+
+      <div class="flex gap-6 mt-4 md:mt-0">
+
+        <a href="#" class="hover:text-white transition">
+          Privacy Policy
+        </a>
+
+        <a href="#" class="hover:text-white transition">
+          Terms
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+  <script src="js/index.js"></script>
+  <script src="js/common/ui.js"></script>
+
+</body>
+</html>

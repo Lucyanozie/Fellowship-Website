@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Sermons | House Of David</title>
+
+  <link href="./output.css" rel="stylesheet" />
+
+  <!-- REMIX ICON -->
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- SCROLL REVEAL -->
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+</head>
+
+<body class="bg-white text-slate-800 overflow-x-hidden font-sans">
+
+  <!-- HEADER -->
+
+  <header class="shadow-md bg-white/95 backdrop-blur-md sticky top-0 z-50 transition-all duration-300">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center py-5 px-6">
+
+      <!-- LOGO -->
+
+      <div class="flex items-center gap-3 group cursor-pointer">
+
+        <img
+          src="images/logo.png"
+          width="50"
+          alt="House Of David Logo"
+          class="transition duration-500 group-hover:rotate-6 group-hover:scale-110"
+        />
+
+        <span class="font-serif font-bold text-xl tracking-wide text-slate-900">
+          House Of David
+        </span>
+
+      </div>
+
+      <!-- MOBILE BUTTON -->
+
+      <div
+        id="menu-btn"
+        class="block sm:hidden cursor-pointer text-3xl hover:text-blue-600 transition duration-300 text-slate-700"
+      >
+        <i class="ri-menu-3-line"></i>
+      </div>
+
+      <!-- DESKTOP NAV -->
+
+      <div class="hidden sm:flex gap-6 items-center">
+
+        <ul class="flex gap-5 font-medium text-slate-700">
+
+          <li>
+            <a
+              href="index.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="sermons.html"
+              class="text-blue-600  transition duration-300 hover:scale-105 inline-block"
+            >
+              Sermons
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="events.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="prayer.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Prayer
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="blog.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Blog
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="giving.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Giving
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+
+    <div
+      id="mobile-menu"
+      class="hidden sm:hidden bg-white border-t border-slate-100 shadow-lg"
+    >
+
+      <ul class="flex flex-col gap-5 p-6 text-center font-medium text-slate-700">
+
+        <li><a href="index.html" class="hover:text-blue-600 transition">Home</a></li>
+        <li><a href="sermons.html" class="text-blue-600 font-semibold">Sermons</a></li>
+        <li><a href="events.html" class="hover:text-blue-600 transition">Events</a></li>
+        <li><a href="prayer.html" class="hover:text-blue-600 transition">Prayer</a></li>
+        <li><a href="blog.html" class="hover:text-blue-600 transition">Blog</a></li>
+        <li><a href="giving.html" class="hover:text-blue-600 transition">Giving</a></li>
+
+      </ul>
+
+    </div>
+
+  </header>
+
+  <main class="bg-white">
+
+    <!-- HERO SECTION -->
+
+    <section
+      class="relative h-[500px] bg-cover bg-center bg-fixed overflow-hidden"
+      style="background-image: url(images/lake.png)"
+    >
+
+      <!-- CINEMATIC DARK OVERLAY -->
+
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/40"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-slate-950/30"></div>
+
+      <!-- CONTENT -->
+
+      <div class="relative h-full flex items-center px-6 md:px-16">
+
+        <div class="max-w-2xl reveal">
+
+          <p class="uppercase tracking-[6px] text-amber-400 text-sm font-semibold mb-5">
+            Word &amp; Worship
+          </p>
+
+          <h1 class="text-5xl md:text-7xl text-white font-serif leading-tight">
+
+            Sermons
+
+          </h1>
+
+          <!-- UNDERLINE -->
+
+          <div class="w-16 h-1 bg-amber-400 mt-5 mb-7 rounded-full"></div>
+
+          <p class="text-slate-200 text-lg md:text-xl leading-relaxed">
+
+            Experience powerful worship, heartfelt prayer, and life-changing teachings from God's Word. Through our online meetings and campus prayer cells, we provide opportunities for believers to grow spiritually, deepen their relationship with Christ, and be equipped for purposeful Christian living.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SECTION INTRO -->
+
+    <section class="text-center py-24 px-6 reveal bg-white">
+
+      <p class="uppercase tracking-[4px] text-blue-700 mb-4 font-semibold text-sm">
+
+        Recent Messages
+
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-serif text-slate-900 mb-6">
+
+        Latest Sermons
+
+      </h2>
+
+      <div class="w-20 h-1 bg-amber-400 mx-auto mb-8 rounded-full"></div>
+
+      <p class="max-w-2xl mx-auto text-slate-600 leading-8 text-lg">
+
+        Be encouraged through practical, Bible-based teaching that strengthens faith and deepens your walk with Christ.
+
+      </p>
+
+    </section>
+
+    <!-- FEATURED SERMON SECTION -->
+
+    <section class="py-8 px-6 bg-white reveal">
+
+      <div
+        class="max-w-6xl mx-auto grid lg:grid-cols-2 overflow-hidden rounded-[40px] shadow-2xl bg-white"
+      >
+
+        <!-- IMAGE SIDE -->
+
+        <div class="relative group overflow-hidden min-h-[360px]">
+
+          <img
+            src="images/handii.png"
+            alt="Walking in Divine Purpose"
+            class="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition duration-700"
+          >
+
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-900/10 to-transparent"></div>
+
+          <div class="absolute inset-0 flex items-center justify-center">
+
+            <a
+              href="https://youtu.be/Bdu7xyCFVUA"
+              target="_blank"
+              class="w-24 h-24 rounded-full bg-white/20 backdrop-blur-md border border-white/20 flex items-center justify-center hover:scale-110 transition duration-300"
+            >
+
+              <i class="ri-play-fill text-white text-5xl ml-1"></i>
+
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- TEXT SIDE -->
+
+        <div class="bg-gradient-to-r from-blue-600 to-blue-700 text-white flex flex-col justify-center p-10 md:p-16">
+
+          <p class="uppercase tracking-[6px] text-amber-400 text-sm mb-6 font-semibold">
+            Featured Sermon
+          </p>
+
+          <h2 class="text-3xl md:text-4xl font-serif leading-tight mb-8">
+
+            Walking in Divine Purpose
+
+          </h2>
+
+          <div class="w-20 h-1 bg-amber-400 rounded-full mb-8"></div>
+
+          <p class="text-blue-50 leading-8 text-lg mb-10">
+
+            Discover how God guides His people into purpose and destiny through obedience, faith, and complete dependence on Him.
+
+          </p>
+
+          <a
+            href="https://youtu.be/Bdu7xyCFVUA"
+            target="_blank"
+            class="inline-flex items-center gap-3 bg-white text-slate-900 px-8 py-4 rounded-full font-semibold hover:bg-slate-100 hover:scale-105 transition duration-300 w-fit"
+          >
+            Watch Sermon
+            <i class="ri-play-circle-line text-lg"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SERMONS GRID -->
+
+    <section class="bg-slate-50 mt-24">
+
+      <div class="max-w-6xl mx-auto px-6 py-24">
+
+        <div class="text-center mb-16">
+          <p class="uppercase tracking-[4px] text-blue-700 mb-4 font-semibold text-sm">More To Explore</p>
+          <h2 class="text-3xl md:text-4xl font-serif text-slate-900">All Sermons</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10">
+
+          <!-- CARD 1 -->
+
+          <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/handii.png"
+                alt="Walking in Divine Purpose"
+                class="w-full h-64 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Latest Sermon
+
+              </p>
+
+              <h3 class="font-serif text-2xl font-bold mb-4 text-slate-900">
+
+                Walking in Divine Purpose
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-8">
+
+                Discover how God guides His people into purpose and destiny through obedience, faith, and complete dependence on Him.
+
+              </p>
+
+              <a
+                href="https://youtu.be/Bdu7xyCFVUA"
+                target="_blank"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-full font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Watch Sermon
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 2 -->
+
+          <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/image.png"
+                alt="The Power of Persistent Prayer"
+                class="w-full h-64 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Sunday Service
+
+              </p>
+
+              <h3 class="font-serif text-2xl font-bold mb-4 text-slate-900">
+
+                The Power of Persistent Prayer
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-8">
+
+                Learn how a consistent prayer life builds intimacy with God and releases His power in every area of life.
+
+              </p>
+
+              <a
+                href="https://youtu.be/BgtGMmPw0UQ"
+                target="_blank"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-full font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Watch Sermon
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 3 -->
+
+          <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/mission.png"
+                alt="Growing in Faith"
+                class="w-full h-64 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Bible Study
+
+              </p>
+
+              <h3 class="font-serif text-2xl font-bold mb-4 text-slate-900">
+
+                Growing in Faith
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-8">
+
+                A practical teaching on developing unwavering faith through God's Word, prayer, and daily obedience.
+
+              </p>
+
+              <a
+                href="https://youtu.be/swgAp79IxNs"
+                target="_blank"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-full font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Watch Sermon
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 4 -->
+
+          <div class="bg-white rounded-2xl shadow-xl overflow-hidden transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/SPIRIT.png"
+                alt="Living by the Spirit"
+                class="w-full h-64 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Teaching Series
+
+              </p>
+
+              <h3 class="font-serif text-2xl font-bold mb-4 text-slate-900">
+
+                Living by the Spirit
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-8">
+
+                Explore how believers can walk daily under the guidance and power of the Holy Spirit.
+
+              </p>
+
+              <a
+                href="https://youtu.be/vtgDDoPKMAM"
+                target="_blank"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-7 py-3 rounded-full font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Watch Sermon
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="bg-gradient-to-r from-blue-600 to-blue-700 text-white pt-20 pb-8">
+
+  <div class="max-w-7xl mx-auto px-8">
+
+    <!-- TOP FOOTER -->
+    <div class="grid md:grid-cols-4 gap-14 border-b border-white/10 pb-16">
+
+      <!-- BRAND -->
+      <div>
+
+        <div class="flex items-center gap-3 mb-6">
+
+          <img src="images/logo.png" class="w-12" alt="logo">
+
+          <h2 class="font-serif text-2xl font-bold">
+            House Of David
+          </h2>
+
+        </div>
+
+        <p class="text-blue-50 leading-8 mb-6">
+          Raising believers grounded in prayer, worship,
+          and the Word of God through fellowship,
+          discipleship, and kingdom service.
+        </p>
+
+        <!-- SOCIALS -->
+        <div class="flex gap-4">
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-instagram-line text-amber-400"></i>
+
+          </a>
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-youtube-line text-amber-400"></i>
+
+          </a>
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-facebook-circle-line text-amber-400"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Quick Links
+        </h3>
+
+        <ul class="space-y-4 text-blue-50">
+
+          <li>
+            <a href="index.html" class="hover:text-white transition">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="sermons.html" class="hover:text-white transition">
+              Sermons
+            </a>
+          </li>
+
+          <li>
+            <a href="events.html" class="hover:text-white transition">
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a href="prayer.html" class="hover:text-white transition">
+              Prayer Requests
+            </a>
+          </li>
+
+          <li>
+            <a href="giving.html" class="hover:text-white transition">
+              Giving
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Contact Us
+        </h3>
+
+        <div class="space-y-5 text-blue-50">
+
+          <div class="flex gap-4">
+
+            <i class="ri-map-pin-line text-xl text-amber-400"></i>
+
+            <p>
+              Ebonyi State, Nigeria
+            </p>
+
+          </div>
+
+          <div class="flex gap-4">
+
+            <i class="ri-phone-line text-xl text-amber-400"></i>
+
+            <p>
+              +234 800 000 0000
+            </p>
+
+          </div>
+
+          <div class="flex gap-4">
+
+            <i class="ri-mail-line text-xl text-amber-400"></i>
+
+            <p>
+              info@houseofdavid.org
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Stay Connected
+        </h3>
+
+        <p class="text-blue-50 mb-6 leading-7">
+          Subscribe to receive updates,
+          devotionals, and latest sermons.
+        </p>
+
+        <form id="newsletter-form" class="space-y-4">
+
+    <input
+        id="newsletter-email"
+        type="email"
+        placeholder="Enter your email"
+        class="w-full p-4 rounded-2xl bg-white/10 border border-white/10 text-white placeholder:text-blue-100 focus:outline-none focus:ring-2 focus:ring-amber-400"
+    >
+
+    <button
+        type="submit"
+        class="w-full bg-white hover:bg-slate-100 hover:scale-105 text-slate-900 transition py-4 rounded-full font-semibold tracking-wide">
+
+        SUBSCRIBE
+
+    </button>
+
+</form>
+
+<p id="newsletter-message" class="text-center mt-4 text-sm"></p>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM BAR -->
+
+    <div class="flex flex-col md:flex-row justify-between items-center pt-8 text-blue-50 text-sm">
+
+      <p>
+        © 2026 House Of David. All rights reserved.
+      </p>
+
+      <div class="flex gap-6 mt-4 md:mt-0">
+
+        <a href="#" class="hover:text-white transition">
+          Privacy Policy
+        </a>
+
+        <a href="#" class="hover:text-white transition">
+          Terms
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+ <script src="js/common/ui.js"></script>
+
+</body>
+
+</html>

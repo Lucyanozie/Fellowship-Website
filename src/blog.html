@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Blog | House Of David</title>
+
+  <link href="./output.css" rel="stylesheet" />
+
+  <!-- REMIX ICON -->
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- SCROLL REVEAL -->
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+</head>
+
+<body class="overflow-x-hidden bg-white text-slate-800 font-sans">
+
+  <!-- HEADER -->
+
+  <header class="shadow-md bg-white/95 backdrop-blur-md sticky top-0 z-50 transition-all duration-300 relative">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center py-5 px-6">
+
+      <!-- LOGO -->
+      <div class="flex items-center gap-3 group cursor-pointer">
+        <img
+          src="images/logo.png"
+          width="50"
+          alt="House Of David Logo"
+          class="transition duration-500 group-hover:rotate-6 group-hover:scale-110"
+        />
+        <span class="font-serif font-bold text-xl tracking-wide text-slate-900">
+          House Of David
+        </span>
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <div
+        id="menu-btn"
+        class="flex items-center justify-center sm:hidden cursor-pointer text-3xl hover:text-blue-600 transition duration-300 text-slate-700"
+      >
+        <i class="ri-menu-3-line"></i>
+      </div>
+
+      <!-- DESKTOP NAV -->
+      <div class="hidden sm:flex gap-6 items-center">
+        <ul class="flex gap-5 font-medium text-slate-700">
+          <li><a href="index.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Home</a></li>
+          <li><a href="sermons.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Sermons</a></li>
+          <li><a href="events.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Events</a></li>
+          <li><a href="prayer.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Prayer</a></li>
+          <li><a href="blog.html" class="text-blue-600 font-semibold transition duration-300 hover:scale-105 inline-block">Blog</a></li>
+          <li><a href="giving.html" class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block">Giving</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div
+      id="mobile-menu"
+      class="hidden sm:hidden absolute top-full left-0 w-full bg-white border-t border-slate-100 shadow-lg z-40 transition-all duration-500"
+    >
+      <ul class="flex flex-col gap-5 p-6 text-center font-medium text-slate-700">
+        <li><a href="index.html" class="hover:text-blue-600 transition">Home</a></li>
+        <li><a href="sermons.html" class="hover:text-blue-600 transition">Sermons</a></li>
+        <li><a href="events.html" class="hover:text-blue-600 transition">Events</a></li>
+        <li><a href="prayer.html" class="hover:text-blue-600 transition">Prayer</a></li>
+        <li><a href="blog.html" class="text-blue-600 font-semibold">Blog</a></li>
+        <li><a href="giving.html" class="hover:text-blue-600 transition">Giving</a></li>
+      </ul>
+    </div>
+
+  </header>
+
+  <main class="bg-white">
+
+    <!-- HERO SECTION -->
+
+    <section
+      class="relative h-[500px] bg-cover bg-center bg-fixed overflow-hidden"
+      style="background-image: url(images/lake.png)"
+    >
+
+      <!-- CINEMATIC DARK OVERLAY -->
+
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/50"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-slate-950/30"></div>
+
+      <!-- CONTENT -->
+
+      <div class="relative h-full flex items-center px-6 md:px-16">
+
+        <div class="max-w-2xl reveal">
+
+          <p class="uppercase tracking-[6px] text-amber-400 text-sm font-semibold mb-5">
+            Words That Encourage
+          </p>
+
+          <h1 class="text-5xl md:text-7xl text-white font-serif leading-tight">
+
+            Blog
+
+          </h1>
+
+          <!-- UNDERLINE -->
+
+          <div class="w-16 h-1 bg-amber-400 mt-5 mb-7 rounded-full"></div>
+
+          <p class="text-slate-200 text-lg md:text-xl leading-relaxed">
+
+            Reflections, teachings, and stories to strengthen your faith and inspire your everyday walk with Christ.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SECTION INTRO -->
+
+    <section class="text-center py-24 px-6 reveal bg-white">
+
+      <p class="uppercase tracking-[4px] text-blue-700 mb-4 font-semibold text-sm">
+
+        From Our Community
+
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-serif text-slate-900 mb-6">
+
+        Latest Articles
+
+      </h2>
+
+      <div class="w-20 h-1 bg-amber-400 mx-auto mb-8 rounded-full"></div>
+
+      <p class="max-w-2xl mx-auto text-slate-600 leading-8 text-lg">
+
+        Practical wisdom and biblical insight written to help you grow deeper in your relationship with God, one article at a time.
+
+      </p>
+
+    </section>
+
+    <!-- FEATURED POST SECTION -->
+
+    <section class="py-8 px-6 bg-white reveal">
+
+      <div
+        class="max-w-6xl mx-auto grid lg:grid-cols-2 overflow-hidden rounded-[40px] shadow-2xl bg-white"
+      >
+
+        <!-- IMAGE SIDE -->
+
+        <div class="relative group overflow-hidden min-h-[360px]">
+
+          <img
+            src="images/bible.png"
+            alt="Walking in Faith During Uncertain Times"
+            class="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition duration-700"
+          >
+
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-900/10 to-transparent"></div>
+
+        </div>
+
+        <!-- TEXT SIDE -->
+
+        <div class="bg-gradient-to-r from-blue-600 to-blue-700 text-white flex flex-col justify-center p-10 md:p-16">
+
+          <p class="uppercase tracking-[6px] text-amber-400 text-sm mb-6 font-semibold">
+            Featured Post
+          </p>
+
+          <h2 class="text-3xl md:text-4xl font-serif leading-tight mb-6">
+
+            Walking In Faith During Uncertain Times
+
+          </h2>
+
+          <div class="w-20 h-1 bg-amber-400 rounded-full mb-6"></div>
+
+          <div class="flex items-center gap-3 mb-8 text-blue-50 text-sm">
+            <i class="ri-calendar-line text-amber-400"></i>
+            <span>June 21, 2026</span>
+            <span class="text-blue-300">•</span>
+            <span>Faith &amp; Encouragement</span>
+          </div>
+
+          <p class="text-blue-50 leading-8 text-lg mb-10">
+
+            When the road ahead feels unclear, Scripture reminds us that faith is not the absence of uncertainty but trust in God's faithfulness through it. Discover how to anchor your heart in His promises when life doesn't make sense.
+
+          </p>
+
+          <a
+            href="#"
+            class="inline-flex items-center gap-3 bg-white text-slate-900 px-8 py-4 rounded-full font-semibold hover:bg-slate-100 hover:scale-105 transition duration-300 w-fit"
+          >
+            Read Article
+            <i class="ri-arrow-right-line text-lg"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- BLOG GRID -->
+
+    <section class="bg-slate-50 mt-24">
+
+      <div class="max-w-6xl mx-auto px-6 py-24">
+
+        <div class="text-center mb-16">
+          <p class="uppercase tracking-[4px] text-blue-700 mb-4 font-semibold text-sm">More To Read</p>
+          <h2 class="text-3xl md:text-4xl font-serif text-slate-900">All Articles</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <!-- CARD 1 -->
+
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/handii.png"
+                alt="5 Keys to a Consistent Prayer Life"
+                class="w-full h-52 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Prayer
+
+              </p>
+
+              <h3 class="font-serif text-xl font-bold mb-3 text-slate-900">
+
+                5 Keys To A Consistent Prayer Life
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-6 text-sm">
+
+                Building a daily habit of prayer doesn't happen by accident. Here are five practical keys to help you stay consistent and intentional.
+
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Read More
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 2 -->
+
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/SPIRIT.png"
+                alt="Understanding the Holy Spirit's Role in Daily Life"
+                class="w-full h-52 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Holy Spirit
+
+              </p>
+
+              <h3 class="font-serif text-xl font-bold mb-3 text-slate-900">
+
+                Understanding The Holy Spirit's Role
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-6 text-sm">
+
+                The Holy Spirit is our comforter, guide, and source of power. Explore what it means to walk in step with Him every single day.
+
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Read More
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 3 -->
+
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/mission.png"
+                alt="The Power of Community in the Christian Walk"
+                class="w-full h-52 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Community
+
+              </p>
+
+              <h3 class="font-serif text-xl font-bold mb-3 text-slate-900">
+
+                The Power Of Community
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-6 text-sm">
+
+                We were never meant to walk this journey alone. Discover why fellowship and accountability are essential to spiritual growth.
+
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Read More
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 4 -->
+
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/worship.png"
+                alt="How to Study the Bible Effectively"
+                class="w-full h-52 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Bible Study
+
+              </p>
+
+              <h3 class="font-serif text-xl font-bold mb-3 text-slate-900">
+
+                How To Study The Bible Effectively
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-6 text-sm">
+
+                Reading Scripture is one thing, studying it is another. Learn a simple framework that will deepen your understanding of God's Word.
+
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Read More
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 5 -->
+
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/baptism.png"
+                alt="What Baptism Really Means"
+                class="w-full h-52 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Discipleship
+
+              </p>
+
+              <h3 class="font-serif text-xl font-bold mb-3 text-slate-900">
+
+                What Baptism Really Means
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-6 text-sm">
+
+                Baptism is more than a tradition, it's a public declaration of faith. Unpack the meaning and significance behind this powerful step.
+
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Read More
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- CARD 6 -->
+
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-slate-100 transition duration-500 hover:-translate-y-2 hover:shadow-2xl group reveal">
+
+            <div class="overflow-hidden">
+
+              <img
+                src="images/image.png"
+                alt="Raising Godly Children in a Digital Age"
+                class="w-full h-52 object-cover transition duration-700 group-hover:scale-110"
+              >
+
+            </div>
+
+            <div class="p-8">
+
+              <p class="text-blue-700 text-sm uppercase tracking-wider mb-3 font-semibold">
+
+                Family
+
+              </p>
+
+              <h3 class="font-serif text-xl font-bold mb-3 text-slate-900">
+
+                Raising Godly Children In A Digital Age
+
+              </h3>
+
+              <p class="text-slate-600 leading-7 mb-6 text-sm">
+
+                Parenting in today's world comes with unique challenges. Here's how to anchor your children in faith amid constant digital noise.
+
+              </p>
+
+              <a
+                href="#"
+                class="inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition duration-300 hover:scale-105"
+              >
+
+                Read More
+
+                <i class="ri-arrow-right-line transition duration-300 group-hover:translate-x-1"></i>
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- NEWSLETTER CTA SECTION -->
+
+    <section class="bg-white py-28">
+
+      <div class="max-w-5xl mx-auto px-6">
+
+        <div class="bg-gradient-to-br from-blue-600 to-blue-700 rounded-[40px] shadow-2xl px-8 md:px-16 py-16 text-center text-white reveal">
+
+          <p class="uppercase tracking-[6px] text-amber-400 text-sm font-semibold mb-5">
+            Never Miss A Post
+          </p>
+
+          <h2 class="text-3xl md:text-5xl font-serif leading-tight mb-6">
+
+            Get New Articles In Your Inbox
+
+          </h2>
+
+          <div class="w-20 h-1 bg-amber-400 mx-auto mb-8 rounded-full"></div>
+
+          <p class="text-blue-50 text-lg leading-8 max-w-2xl mx-auto mb-10">
+
+            Subscribe to receive fresh teaching, devotionals, and encouragement delivered straight to your inbox.
+
+          </p>
+
+          <a
+            href="#"
+            class="inline-flex items-center gap-3 bg-white text-slate-900 px-10 py-4 rounded-full font-semibold hover:bg-slate-100 hover:scale-105 transition duration-300"
+          >
+            Subscribe For Updates
+            <i class="ri-arrow-right-line text-lg"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="bg-gradient-to-r from-blue-600 to-blue-700 text-white pt-20 pb-8">
+
+  <div class="max-w-7xl mx-auto px-8">
+
+    <!-- TOP FOOTER -->
+    <div class="grid md:grid-cols-4 gap-14 border-b border-white/10 pb-16">
+
+      <!-- BRAND -->
+      <div>
+
+        <div class="flex items-center gap-3 mb-6">
+
+          <img src="images/logo.png" class="w-12" alt="logo">
+
+          <h2 class="font-serif text-2xl font-bold">
+            House Of David
+          </h2>
+
+        </div>
+
+        <p class="text-blue-50 leading-8 mb-6">
+          Raising believers grounded in prayer, worship,
+          and the Word of God through fellowship,
+          discipleship, and kingdom service.
+        </p>
+
+        <!-- SOCIALS -->
+        <div class="flex gap-4">
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-instagram-line text-amber-400"></i>
+
+          </a>
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-youtube-line text-amber-400"></i>
+
+          </a>
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-facebook-circle-line text-amber-400"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Quick Links
+        </h3>
+
+        <ul class="space-y-4 text-blue-50">
+
+          <li>
+            <a href="index.html" class="hover:text-white transition">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="sermons.html" class="hover:text-white transition">
+              Sermons
+            </a>
+          </li>
+
+          <li>
+            <a href="events.html" class="hover:text-white transition">
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a href="prayer.html" class="hover:text-white transition">
+              Prayer Requests
+            </a>
+          </li>
+
+          <li>
+            <a href="giving.html" class="hover:text-white transition">
+              Giving
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Contact Us
+        </h3>
+
+        <div class="space-y-5 text-blue-50">
+
+          <div class="flex gap-4">
+
+            <i class="ri-map-pin-line text-xl text-amber-400"></i>
+
+            <p>
+              Ebonyi State, Nigeria
+            </p>
+
+          </div>
+
+          <div class="flex gap-4">
+
+            <i class="ri-phone-line text-xl text-amber-400"></i>
+
+            <p>
+              +234 800 000 0000
+            </p>
+
+          </div>
+
+          <div class="flex gap-4">
+
+            <i class="ri-mail-line text-xl text-amber-400"></i>
+
+            <p>
+              info@houseofdavid.org
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Stay Connected
+        </h3>
+
+        <p class="text-blue-50 mb-6 leading-7">
+          Subscribe to receive updates,
+          devotionals, and latest sermons.
+        </p>
+
+        <form id="newsletter-form" class="space-y-4">
+
+    <input
+        id="newsletter-email"
+        type="email"
+        placeholder="Enter your email"
+        class="w-full p-4 rounded-2xl bg-white/10 border border-white/10 text-white placeholder:text-blue-100 focus:outline-none focus:ring-2 focus:ring-amber-400"
+    >
+
+    <button
+        type="submit"
+        class="w-full bg-white hover:bg-slate-100 hover:scale-105 text-slate-900 transition py-4 rounded-full font-semibold tracking-wide">
+
+        SUBSCRIBE
+
+    </button>
+
+</form>
+
+<p id="newsletter-message" class="text-center mt-4 text-sm"></p>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM BAR -->
+
+    <div class="flex flex-col md:flex-row justify-between items-center pt-8 text-blue-50 text-sm">
+
+      <p>
+        © 2026 House Of David. All rights reserved.
+      </p>
+
+      <div class="flex gap-6 mt-4 md:mt-0">
+
+        <a href="#" class="hover:text-white transition">
+          Privacy Policy
+        </a>
+
+        <a href="#" class="hover:text-white transition">
+          Terms
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+  
+
+  
+ <script src="js/common/ui.js"></script>
+
+</body>
+
+</html>

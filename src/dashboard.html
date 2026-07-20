@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Admin Dashboard | House Of David</title>
+
+  <!-- AUTH CHECK — must run before the page renders -->
+  <script src="js/common/auth.js"></script>
+  <script>
+    requireAuth();
+  </script>
+
+  <link href="./output.css" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+
+</head>
+
+<body class="overflow-x-hidden bg-slate-50 text-slate-800 font-sans">
+
+  <div class="flex min-h-screen">
+
+    <!-- SIDEBAR -->
+
+    <aside id="sidebar"
+      class="sticky lg:static z-50 w-64 bg-gradient-to-b from-slate-900 via-slate-900 to-blue-950 text-white flex flex-col transition-transform duration-300 -translate-x-full lg:translate-x-0">
+
+      <div class="flex items-center gap-3 px-7 py-8 border-b border-white/10">
+        <img src="images/logo.png" width="38" alt="House Of David Logo">
+        <div>
+          <p class="font-serif font-bold text-base tracking-wide leading-tight">House Of David</p>
+          <p class="text-[10px] uppercase tracking-[3px] text-slate-400 mt-0.5">Ministry Dashboard</p>
+        </div>
+      </div>
+
+      <nav class="flex-1 px-4 py-8 space-y-0.5 overflow-y-auto">
+
+        <p class="uppercase tracking-[3px] text-slate-500 text-[10px] font-semibold px-3 mb-4">Overview</p>
+
+        <a href="#dashboard" data-page="dashboard"
+          class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition">
+          <i class="ri-dashboard-line"></i> Dashboard
+        </a>
+
+        <p class="uppercase tracking-[3px] text-slate-500 text-[10px] font-semibold px-3 mt-8 mb-4">Manage</p>
+
+        <a href="#sermons" data-page="sermons"
+          class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition">
+          <i class="ri-play-circle-line"></i> Sermons
+        </a>
+
+        <a href="#events" data-page="events"
+          class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition">
+          <i class="ri-calendar-event-line"></i> Events
+        </a>
+
+        <a href="#blog" data-page="blog"
+          class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition">
+          <i class="ri-article-line"></i> Blog Posts
+        </a>
+
+        <a href="#prayer" data-page="prayer"
+          class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition">
+          <i class="ri-hearts-line"></i> Prayer Requests
+        </a>
+
+        <a href="#giving" data-page="giving"
+          class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition">
+          <i class="ri-hand-coin-line"></i> Donations
+        </a>
+
+        <p class="uppercase tracking-[3px] text-slate-500 text-[10px] font-semibold px-3 mt-8 mb-4">Account</p>
+
+        <a href="#settings" data-page="settings"
+          class="nav-link flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition">
+          <i class="ri-settings-3-line"></i> Settings
+        </a>
+
+        <a href="index.html"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-400 hover:bg-white/5 hover:text-slate-100 transition text-sm">
+          <i class="ri-global-line"></i> View Website
+        </a>
+
+      </nav>
+
+      <div class="px-4 py-6 border-t border-white/10">
+        <a href="login.html"
+          class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-400 hover:bg-white/5 hover:text-slate-100 transition text-sm">
+          <i class="ri-logout-box-line"></i> Log Out
+        </a>
+      </div>
+
+    </aside>
+
+    <div id="sidebar-overlay" class="hidden fixed inset-0 bg-slate-950/50 z-40 lg:hidden"></div>
+
+    <!-- MAIN -->
+
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <header class="bg-white border-b border-slate-100 sticky top-0 z-30">
+        <div class="flex items-center justify-between px-6 md:px-10 py-4 gap-4">
+          <div class="flex items-center gap-4">
+            <button id="menu-toggle" class="lg:hidden text-xl text-slate-600 hover:text-blue-600 transition">
+              <i class="ri-menu-3-line"></i>
+            </button>
+            <div
+              class="hidden md:flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-full px-4 py-2 w-64">
+              <i class="ri-search-line text-slate-400 text-sm"></i>
+              <input type="text" placeholder="Search..."
+                class="bg-transparent text-sm text-slate-700 placeholder:text-slate-400 focus:outline-none w-full">
+            </div>
+          </div>
+          <div class="flex items-center gap-5">
+            <p id="todays-date" class="hidden md:block text-sm text-slate-500"></p>
+            <button class="relative text-slate-500 hover:text-blue-600 transition text-xl">
+              <i class="ri-notification-3-line"></i>
+              <span class="absolute -top-1 -right-1 w-2 h-2 bg-amber-400 rounded-full"></span>
+            </button>
+            <div class="flex items-center gap-3">
+              <img src="images/logo.png" class="w-9 h-9 rounded-full object-cover border border-slate-200"
+                alt="Admin avatar">
+              <div class="hidden sm:block">
+                <p class="text-sm font-semibold text-slate-900 leading-tight">Pastor Emmanuel</p>
+                <p class="text-xs text-slate-500">Super Admin</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- PAGES -->
+
+      <main class="flex-1 px-6 md:px-10 py-10">
+
+        <section id="page-dashboard" class="page space-y-8">
+
+
+          <!-- WELCOME SECTION -->
+
+          <section
+            class="bg-white rounded-2xl border border-slate-100 shadow-sm px-8 md:px-12 py-8 flex items-center justify-between">
+
+            <div>
+              <p class="uppercase tracking-[4px] text-blue-700 text-xs font-semibold mb-2">
+                Welcome Back
+              </p>
+
+              <h1 class="font-serif text-3xl md:text-5xl text-slate-900 leading-tight">
+                Pastor Emmanuel
+              </h1>
+            </div>
+
+            <div class="hidden md:flex items-center justify-center w-14 h-14 rounded-full bg-blue-100 text-blue-700">
+              <i class="ri-user-3-line text-2xl"></i>
+            </div>
+
+          </section>
+          <!-- STAT CARDS -->
+
+          <section class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+            <a href="#sermons"
+              class="bg-white p-7 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 hover:-translate-y-0.5 transition duration-300 block">
+
+              <div class="w-11 h-11 rounded-full bg-blue-50 flex items-center justify-center mb-5">
+                <i class="ri-play-circle-line text-xl text-blue-600"></i>
+              </div>
+
+              <p class="text-slate-500 text-sm mb-1">Total Sermons</p>
+              <h3 class="font-serif text-3xl font-bold text-slate-900">48</h3>
+              <p class="text-xs text-slate-400 mt-2">Sermons published to date</p>
+
+            </a>
+
+            <a href="#giving"
+              class="bg-white p-7 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 hover:-translate-y-0.5 transition duration-300 block">
+
+              <div class="w-11 h-11 rounded-full bg-blue-50 flex items-center justify-center mb-5">
+                <i class="ri-hand-coin-line text-xl text-blue-600"></i>
+              </div>
+
+              <p class="text-slate-500 text-sm mb-1">Donations This Month</p>
+              <h3 class="font-serif text-3xl font-bold text-slate-900">₦4.2M</h3>
+              <p class="text-xs text-slate-400 mt-2">Up from last month</p>
+
+            </a>
+
+            <a href="#events"
+              class="bg-white p-7 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 hover:-translate-y-0.5 transition duration-300 block">
+
+              <div class="w-11 h-11 rounded-full bg-blue-50 flex items-center justify-center mb-5">
+                <i class="ri-calendar-event-line text-xl text-blue-600"></i>
+              </div>
+
+              <p class="text-slate-500 text-sm mb-1">Upcoming Events</p>
+              <h3 class="font-serif text-3xl font-bold text-slate-900">6</h3>
+              <p class="text-xs text-slate-400 mt-2">Scheduled this month</p>
+
+            </a>
+
+            <a href="#prayer"
+              class="bg-white p-7 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 hover:-translate-y-0.5 transition duration-300 block">
+
+              <div class="w-11 h-11 rounded-full bg-amber-50 flex items-center justify-center mb-5">
+                <i class="ri-hearts-line text-xl text-amber-500"></i>
+              </div>
+
+              <p class="text-slate-500 text-sm mb-1">Prayer Requests</p>
+              <h3 class="font-serif text-3xl font-bold text-slate-900">37</h3>
+              <p class="text-xs text-amber-500 mt-2 font-medium">14 awaiting response</p>
+
+            </a>
+
+          </section>
+
+          <!-- SCRIPTURE + QUICK ACTIONS -->
+
+          <section class="grid lg:grid-cols-3 gap-5">
+
+            <!-- TODAY'S SCRIPTURE -->
+
+            <div
+              class="bg-gradient-to-br from-blue-600 to-blue-700 rounded-2xl p-8 text-white flex flex-col justify-between">
+
+              <div>
+                <p class="uppercase tracking-[4px] text-amber-400 text-xs font-semibold mb-5">
+                  Today's Scripture
+                </p>
+
+                <p class="font-serif text-xl leading-9 text-white mb-6">
+                  "Trust in the Lord with all your heart and lean not on your own understanding."
+                </p>
+
+                <div class="w-14 h-0.5 bg-amber-400 mb-5 rounded-full"></div>
+
+                <p class="text-blue-100 text-sm">— Proverbs 3:5</p>
+              </div>
+
+            </div>
+
+            <!-- QUICK ACTIONS -->
+
+            <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-100 shadow-sm p-8">
+
+              <p class="uppercase tracking-[4px] text-blue-700 text-xs font-semibold mb-2">Shortcuts</p>
+              <h3 class="font-serif text-xl text-slate-900 mb-6">Quick Actions</h3>
+
+              <div class="grid sm:grid-cols-2 gap-3">
+
+                <a href="#sermons/new"
+                  class="flex items-center gap-3 bg-slate-50 hover:bg-blue-50 border border-slate-100 hover:border-blue-100 px-5 py-4 rounded-xl transition">
+                  <i class="ri-play-circle-line text-xl text-blue-600"></i>
+                  <span class="text-sm font-medium text-slate-700">Upload New Sermon</span>
+                </a>
+
+                <a href="#events/new"
+                  class="flex items-center gap-3 bg-slate-50 hover:bg-blue-50 border border-slate-100 hover:border-blue-100 px-5 py-4 rounded-xl transition">
+                  <i class="ri-calendar-event-line text-xl text-blue-600"></i>
+                  <span class="text-sm font-medium text-slate-700">Create New Event</span>
+                </a>
+
+                <a href="#blog/new"
+                  class="flex items-center gap-3 bg-slate-50 hover:bg-blue-50 border border-slate-100 hover:border-blue-100 px-5 py-4 rounded-xl transition">
+                  <i class="ri-article-line text-xl text-blue-600"></i>
+                  <span class="text-sm font-medium text-slate-700">Write Blog Post</span>
+                </a>
+
+                <a href="#giving/export"
+                  class="flex items-center gap-3 bg-slate-50 hover:bg-blue-50 border border-slate-100 hover:border-blue-100 px-5 py-4 rounded-xl transition">
+                  <i class="ri-download-2-line text-xl text-blue-600"></i>
+                  <span class="text-sm font-medium text-slate-700">Export Donations Report</span>
+                </a>
+
+              </div>
+
+            </div>
+
+          </section>
+
+          <!-- DONATIONS CHART -->
+
+          <section class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+
+            <div class="flex items-center justify-between mb-10">
+
+              <div>
+                <p class="uppercase tracking-[4px] text-blue-700 text-xs font-semibold mb-2">Giving Overview</p>
+                <h3 class="font-serif text-xl text-slate-900">Donations — Last 6 Months</h3>
+              </div>
+
+              <span
+                class="text-xs font-medium text-slate-500 bg-slate-50 border border-slate-200 px-4 py-1.5 rounded-full">2026</span>
+
+            </div>
+
+            <!-- GRID LINES + BARS -->
+
+            <div class="relative">
+
+              <div class="absolute inset-0 flex flex-col justify-between pointer-events-none pb-7">
+                <div class="border-t border-slate-100 w-full"></div>
+                <div class="border-t border-slate-100 w-full"></div>
+                <div class="border-t border-slate-100 w-full"></div>
+                <div class="border-t border-slate-100 w-full"></div>
+              </div>
+
+              <div class="flex items-end justify-between gap-4 h-52 px-1 relative">
+
+                <div class="flex-1 flex flex-col items-center gap-3">
+                  <p class="text-xs text-slate-400 font-medium">₦1.8M</p>
+                  <div class="w-full bg-blue-100 rounded-t-lg" style="height: 45%"></div>
+                  <span class="text-xs text-slate-500">Jan</span>
+                </div>
+
+                <div class="flex-1 flex flex-col items-center gap-3">
+                  <p class="text-xs text-slate-400 font-medium">₦2.4M</p>
+                  <div class="w-full bg-blue-100 rounded-t-lg" style="height: 60%"></div>
+                  <span class="text-xs text-slate-500">Feb</span>
+                </div>
+
+                <div class="flex-1 flex flex-col items-center gap-3">
+                  <p class="text-xs text-slate-400 font-medium">₦1.5M</p>
+                  <div class="w-full bg-blue-100 rounded-t-lg" style="height: 38%"></div>
+                  <span class="text-xs text-slate-500">Mar</span>
+                </div>
+
+                <div class="flex-1 flex flex-col items-center gap-3">
+                  <p class="text-xs text-slate-400 font-medium">₦2.8M</p>
+                  <div class="w-full bg-blue-100 rounded-t-lg" style="height: 70%"></div>
+                  <span class="text-xs text-slate-500">Apr</span>
+                </div>
+
+                <div class="flex-1 flex flex-col items-center gap-3">
+                  <p class="text-xs text-slate-400 font-medium">₦2.2M</p>
+                  <div class="w-full bg-blue-100 rounded-t-lg" style="height: 55%"></div>
+                  <span class="text-xs text-slate-500">May</span>
+                </div>
+
+                <div class="flex-1 flex flex-col items-center gap-3">
+                  <p class="text-xs text-blue-700 font-semibold">₦4.2M</p>
+                  <div class="w-full bg-blue-600 rounded-t-lg" style="height: 92%"></div>
+                  <span class="text-xs text-slate-900 font-semibold">Jun</span>
+                </div>
+
+              </div>
+
+            </div>
+
+          </section>
+
+          <!-- TABLES -->
+
+          <section class="grid lg:grid-cols-2 gap-5">
+
+            <!-- RECENT DONATIONS -->
+
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+
+              <div class="flex items-center justify-between mb-7">
+                <h3 class="font-serif text-xl text-slate-900">Recent Donations</h3>
+                <a href="#giving" class="text-sm font-semibold text-blue-600 hover:text-blue-700 transition">View
+                  All</a>
+              </div>
+
+              <div class="space-y-1">
+
+                <div class="flex items-center justify-between px-4 py-4 rounded-xl hover:bg-slate-50 transition">
+                  <div class="flex items-center gap-4">
+                    <div
+                      class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center font-serif font-bold text-blue-600 text-sm">
+                      C</div>
+                    <div>
+                      <p class="font-semibold text-slate-900 text-sm leading-tight">Chidinma Okafor</p>
+                      <p class="text-xs text-slate-400 mt-0.5">Online Giving</p>
+                    </div>
+                  </div>
+                  <span class="font-semibold text-slate-900 text-sm">₦25,000</span>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-4 rounded-xl hover:bg-slate-50 transition">
+                  <div class="flex items-center gap-4">
+                    <div
+                      class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center font-serif font-bold text-blue-600 text-sm">
+                      E</div>
+                    <div>
+                      <p class="font-semibold text-slate-900 text-sm leading-tight">Emeka Nwosu</p>
+                      <p class="text-xs text-slate-400 mt-0.5">Bank Transfer</p>
+                    </div>
+                  </div>
+                  <span class="font-semibold text-slate-900 text-sm">₦50,000</span>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-4 rounded-xl hover:bg-slate-50 transition">
+                  <div class="flex items-center gap-4">
+                    <div
+                      class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center font-serif font-bold text-blue-600 text-sm">
+                      A</div>
+                    <div>
+                      <p class="font-semibold text-slate-900 text-sm leading-tight">Amaka Eze</p>
+                      <p class="text-xs text-slate-400 mt-0.5">Recurring Giving</p>
+                    </div>
+                  </div>
+                  <span class="font-semibold text-slate-900 text-sm">₦10,000</span>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-4 rounded-xl hover:bg-slate-50 transition">
+                  <div class="flex items-center gap-4">
+                    <div
+                      class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center font-serif font-bold text-blue-600 text-sm">
+                      U</div>
+                    <div>
+                      <p class="font-semibold text-slate-900 text-sm leading-tight">Uche Bello</p>
+                      <p class="text-xs text-slate-400 mt-0.5">In Person</p>
+                    </div>
+                  </div>
+                  <span class="font-semibold text-slate-900 text-sm">₦15,000</span>
+                </div>
+
+              </div>
+
+            </div>
+
+            <!-- RECENT PRAYER REQUESTS -->
+
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+
+              <div class="flex items-center justify-between mb-7">
+                <h3 class="font-serif text-xl text-slate-900">Recent Prayer Requests</h3>
+                <a href="#prayer" class="text-sm font-semibold text-blue-600 hover:text-blue-700 transition">View
+                  All</a>
+              </div>
+
+              <div class="space-y-1">
+
+                <div class="flex items-center justify-between px-4 py-4 rounded-xl hover:bg-slate-50 transition">
+                  <div>
+                    <p class="font-semibold text-slate-900 text-sm leading-tight">Prayer for Healing</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Grace A. — 2 hours ago</p>
+                  </div>
+                  <span
+                    class="text-xs text-amber-600 bg-amber-50 border border-amber-100 px-3 py-1 rounded-full font-medium shrink-0">Pending</span>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-4 rounded-xl hover:bg-slate-50 transition">
+                  <div>
+                    <p class="font-semibold text-slate-900 text-sm leading-tight">Prayer for Job Search</p>
+                    <p class="text-xs text-slate-400 mt-0.5">John K. — 5 hours ago</p>
+                  </div>
+                  <span
+                    class="text-xs text-emerald-600 bg-emerald-50 border border-emerald-100 px-3 py-1 rounded-full font-medium shrink-0">Prayed
+                    For</span>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-4 rounded-xl hover:bg-slate-50 transition">
+                  <div>
+                    <p class="font-semibold text-slate-900 text-sm leading-tight">Prayer for Family</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Ifeoma O. — 1 day ago</p>
+                  </div>
+                  <span
+                    class="text-xs text-amber-600 bg-amber-50 border border-amber-100 px-3 py-1 rounded-full font-medium shrink-0">Pending</span>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-4 rounded-xl hover:bg-slate-50 transition">
+                  <div>
+                    <p class="font-semibold text-slate-900 text-sm leading-tight">Prayer for Guidance</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Daniel U. — 2 days ago</p>
+                  </div>
+                  <span
+                    class="text-xs text-emerald-600 bg-emerald-50 border border-emerald-100 px-3 py-1 rounded-full font-medium shrink-0">Prayed
+                    For</span>
+                </div>
+
+              </div>
+
+            </div>
+
+          </section>
+
+          <!-- UPCOMING SERVICE + RECENT ACTIVITY -->
+
+          <section class="grid lg:grid-cols-3 gap-5">
+
+            <!-- UPCOMING SERVICE -->
+
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+
+              <p class="uppercase tracking-[4px] text-blue-700 text-xs font-semibold mb-5">
+                Next Service
+              </p>
+
+              <h3 class="font-serif text-xl text-slate-900 mb-4">
+                Sunday Worship Service
+              </h3>
+
+              <div class="w-12 h-0.5 bg-amber-400 mb-5 rounded-full"></div>
+
+              <div class="space-y-3 text-sm text-slate-600">
+
+                <p class="flex items-center gap-3">
+                  <i class="ri-calendar-line text-blue-600 text-base"></i>
+                  Sunday, July 6, 2026
+                </p>
+
+                <p class="flex items-center gap-3">
+                  <i class="ri-time-line text-blue-600 text-base"></i>
+                  9:00 AM — 11:30 AM
+                </p>
+
+                <p class="flex items-center gap-3">
+                  <i class="ri-map-pin-line text-amber-500 text-base"></i>
+                  Main Auditorium
+                </p>
+
+              </div>
+
+            </div>
+
+            <!-- RECENT ACTIVITY -->
+
+            <div class="lg:col-span-2 bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+
+              <h3 class="font-serif text-xl text-slate-900 mb-7">Recent Activity</h3>
+
+              <div class="space-y-5">
+
+                <div class="flex items-start gap-4">
+                  <div class="w-9 h-9 rounded-full bg-blue-50 flex items-center justify-center shrink-0 mt-0.5">
+                    <i class="ri-article-line text-sm text-blue-600"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm text-slate-800"><span class="font-semibold">Blog post published</span> — "Finding
+                      Rest in a Busy Season" is now live.</p>
+                    <p class="text-xs text-slate-400 mt-1">10 minutes ago</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-9 h-9 rounded-full bg-amber-50 flex items-center justify-center shrink-0 mt-0.5">
+                    <i class="ri-hearts-line text-sm text-amber-500"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm text-slate-800"><span class="font-semibold">Prayer request submitted</span> —
+                      Grace Adeyemi requested prayer for healing.</p>
+                    <p class="text-xs text-slate-400 mt-1">2 hours ago</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-9 h-9 rounded-full bg-blue-50 flex items-center justify-center shrink-0 mt-0.5">
+                    <i class="ri-play-circle-line text-sm text-blue-600"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm text-slate-800"><span class="font-semibold">Sermon uploaded</span> — "Walking in
+                      Divine Purpose" is now live.</p>
+                    <p class="text-xs text-slate-400 mt-1">5 hours ago</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-9 h-9 rounded-full bg-blue-50 flex items-center justify-center shrink-0 mt-0.5">
+                    <i class="ri-hand-coin-line text-sm text-blue-600"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm text-slate-800"><span class="font-semibold">Donation received</span> — ₦50,000
+                      given by Emeka Nwosu via bank transfer.</p>
+                    <p class="text-xs text-slate-400 mt-1">1 day ago</p>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </section>
+
+
+        </section>
+
+        <section id="page-sermons" class="page hidden space-y-8">
+          <!-- PAGE HEADER -->
+          <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="uppercase tracking-[6px] text-blue-700 text-xs font-semibold mb-3">Manage</p>
+              <h1 class="font-serif text-3xl md:text-4xl text-slate-900">Sermons</h1>
+            </div>
+            <button onclick="openSermonModal()"
+              class="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition shrink-0">
+              <i class="ri-add-line"></i> Upload New Sermon
+            </button>
+          </section>
+
+          <!-- STATS -->
+          <section class="grid sm:grid-cols-3 gap-5">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+              <p class="text-slate-500 text-sm mb-1">Total Sermons</p>
+              <h3 id="stat-total" class="font-serif text-3xl font-bold text-slate-900">48</h3>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+              <p class="text-slate-500 text-sm mb-1">Published This Month</p>
+              <h3 class="font-serif text-3xl font-bold text-slate-900">4</h3>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+              <p class="text-slate-500 text-sm mb-1">Most Viewed</p>
+              <h3 class="font-serif text-lg font-bold text-slate-900 leading-tight">Walking in Divine Purpose</h3>
+            </div>
+          </section>
+
+          <!-- TABLE -->
+          <section class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="font-serif text-xl text-slate-900">All Sermons</h3>
+              <div
+                class="hidden sm:flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-full px-4 py-2 w-64">
+                <i class="ri-search-line text-slate-400 text-sm"></i>
+                <input id="sermon-search" type="text" placeholder="Filter sermons..."
+                  class="bg-transparent text-sm text-slate-700 placeholder:text-slate-400 focus:outline-none w-full"
+                  oninput="filterSermons()">
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm">
+                <thead>
+                  <tr class="text-left text-slate-400 text-xs uppercase tracking-wider border-b border-slate-100">
+                    <th class="pb-3 font-semibold">Title</th>
+                    <th class="pb-3 font-semibold">Speaker</th>
+                    <th class="pb-3 font-semibold">Date</th>
+                    <th class="pb-3 font-semibold">Series</th>
+                    <th class="pb-3 font-semibold">Status</th>
+                    <th class="pb-3 font-semibold text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="sermon-table-body" class="divide-y divide-slate-50"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- MODAL -->
+          <div id="sermon-modal"
+            class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 px-4">
+            <div class="bg-white rounded-2xl shadow-xl w-full max-w-lg p-8">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-serif text-xl text-slate-900">Upload New Sermon</h3>
+                <button onclick="closeSermonModal()" class="text-slate-400 hover:text-slate-700 transition"><i
+                    class="ri-close-line text-xl"></i></button>
+              </div>
+              <form id="sermon-form" class="space-y-4" onsubmit="return addSermon(event)">
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Title</label>
+                  <input required type="text" id="sermon-title"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Speaker</label>
+                    <input required type="text" id="sermon-speaker"
+                      class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                  </div>
+                  <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Date</label>
+                    <input required type="date" id="sermon-date"
+                      class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                  </div>
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Series</label>
+                  <input type="text" id="sermon-series" placeholder="e.g. Faith Foundations"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Video / Audio URL</label>
+                  <input type="url" id="sermon-media" placeholder="https://..."
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div class="flex items-center justify-end gap-3 pt-2">
+                  <button type="button" onclick="closeSermonModal()"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-500 hover:bg-slate-50 transition">Cancel</button>
+                  <button type="submit"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition">Publish
+                    Sermon</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </section>
+
+        <section id="page-events" class="page hidden space-y-8">
+          <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="uppercase tracking-[6px] text-blue-700 text-xs font-semibold mb-3">Manage</p>
+              <h1 class="font-serif text-3xl md:text-4xl text-slate-900">Events</h1>
+            </div>
+            <button onclick="openEventModal()"
+              class="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition shrink-0">
+              <i class="ri-add-line"></i> Create New Event
+            </button>
+          </section>
+
+          <section id="event-cards" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></section>
+
+          <!-- MODAL -->
+          <div id="event-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 px-4">
+            <div class="bg-white rounded-2xl shadow-xl w-full max-w-lg p-8">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-serif text-xl text-slate-900">Create New Event</h3>
+                <button onclick="closeEventModal()" class="text-slate-400 hover:text-slate-700 transition"><i
+                    class="ri-close-line text-xl"></i></button>
+              </div>
+              <form id="event-form" class="space-y-4" onsubmit="return addEvent(event)">
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Event Title</label>
+                  <input required type="text" id="event-title"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Date</label>
+                    <input required type="date" id="event-date"
+                      class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                  </div>
+                  <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Time</label>
+                    <input required type="time" id="event-time"
+                      class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                  </div>
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Location</label>
+                  <input required type="text" id="event-location"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Description</label>
+                  <textarea id="event-description" rows="3"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400"></textarea>
+                </div>
+                <div class="flex items-center justify-end gap-3 pt-2">
+                  <button type="button" onclick="closeEventModal()"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-500 hover:bg-slate-50 transition">Cancel</button>
+                  <button type="submit"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition">Create
+                    Event</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </section>
+
+        <section id="page-giving" class="page hidden space-y-8">
+          <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="uppercase tracking-[6px] text-blue-700 text-xs font-semibold mb-3">Manage</p>
+              <h1 class="font-serif text-3xl md:text-4xl text-slate-900">Donations</h1>
+            </div>
+            <button onclick="exportCSV()"
+              class="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition shrink-0">
+              <i class="ri-download-2-line"></i> Export Report
+            </button>
+          </section>
+
+          <section class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+              <p class="text-slate-500 text-sm mb-1">This Month</p>
+              <h3 id="stat-month" class="font-serif text-2xl font-bold text-slate-900">₦0</h3>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+              <p class="text-slate-500 text-sm mb-1">This Year</p>
+              <h3 class="font-serif text-2xl font-bold text-slate-900">₦14.9M</h3>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+              <p class="text-slate-500 text-sm mb-1">Average Gift</p>
+              <h3 id="stat-avg" class="font-serif text-2xl font-bold text-slate-900">₦0</h3>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+              <p class="text-slate-500 text-sm mb-1">Top Method</p>
+              <h3 class="font-serif text-2xl font-bold text-slate-900">Online</h3>
+            </div>
+          </section>
+
+          <section class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="font-serif text-xl text-slate-900">Transactions</h3>
+              <select id="giving-filter" onchange="filterGiving()"
+                class="text-sm border border-slate-200 rounded-full px-4 py-2 text-slate-600 focus:outline-none">
+                <option value="all">All Methods</option>
+                <option value="Online Giving">Online Giving</option>
+                <option value="Bank Transfer">Bank Transfer</option>
+                <option value="Recurring Giving">Recurring Giving</option>
+                <option value="In Person">In Person</option>
+              </select>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm">
+                <thead>
+                  <tr class="text-left text-slate-400 text-xs uppercase tracking-wider border-b border-slate-100">
+                    <th class="pb-3 font-semibold">Donor</th>
+                    <th class="pb-3 font-semibold">Amount</th>
+                    <th class="pb-3 font-semibold">Method</th>
+                    <th class="pb-3 font-semibold">Fund</th>
+                    <th class="pb-3 font-semibold">Date</th>
+                  </tr>
+                </thead>
+                <tbody id="giving-table-body" class="divide-y divide-slate-50"></tbody>
+              </table>
+            </div>
+          </section>
+
+        </section>
+
+        <section id="page-prayer" class="page hidden space-y-8">
+          <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="uppercase tracking-[6px] text-blue-700 text-xs font-semibold mb-3">Manage</p>
+              <h1 class="font-serif text-3xl md:text-4xl text-slate-900">Prayer Requests</h1>
+            </div>
+            <div class="flex items-center gap-2 bg-white border border-slate-200 rounded-full p-1">
+              <button onclick="setPrayerFilter('all')" data-filter="all"
+                class="prayer-tab px-4 py-2 rounded-full text-sm font-semibold transition">All</button>
+              <button onclick="setPrayerFilter('Pending')" data-filter="Pending"
+                class="prayer-tab px-4 py-2 rounded-full text-sm font-semibold transition">Pending</button>
+              <button onclick="setPrayerFilter('Prayed For')" data-filter="Prayed For"
+                class="prayer-tab px-4 py-2 rounded-full text-sm font-semibold transition">Prayed For</button>
+            </div>
+          </section>
+
+          <section id="prayer-list" class="space-y-3"></section>
+
+        </section>
+
+        <section id="page-blog" class="page hidden space-y-8">
+          <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="uppercase tracking-[6px] text-blue-700 text-xs font-semibold mb-3">Manage</p>
+              <h1 class="font-serif text-3xl md:text-4xl text-slate-900">Blog Posts</h1>
+            </div>
+            <button onclick="openBlogModal()"
+              class="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition shrink-0">
+              <i class="ri-add-line"></i> Write New Post
+            </button>
+          </section>
+
+          <section class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm">
+                <thead>
+                  <tr class="text-left text-slate-400 text-xs uppercase tracking-wider border-b border-slate-100">
+                    <th class="pb-3 font-semibold">Title</th>
+                    <th class="pb-3 font-semibold">Author</th>
+                    <th class="pb-3 font-semibold">Category</th>
+                    <th class="pb-3 font-semibold">Date</th>
+                    <th class="pb-3 font-semibold">Status</th>
+                    <th class="pb-3 font-semibold text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="blog-table-body" class="divide-y divide-slate-50"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- MODAL -->
+          <div id="blog-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/50 px-4">
+            <div class="bg-white rounded-2xl shadow-xl w-full max-w-xl p-8">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-serif text-xl text-slate-900">Write New Post</h3>
+                <button onclick="closeBlogModal()" class="text-slate-400 hover:text-slate-700 transition"><i
+                    class="ri-close-line text-xl"></i></button>
+              </div>
+              <form id="blog-form" class="space-y-4" onsubmit="return addPost(event)">
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Title</label>
+                  <input required type="text" id="blog-title"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Category</label>
+                  <input type="text" id="blog-category" placeholder="e.g. Devotional, Announcement"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Content</label>
+                  <textarea required id="blog-content" rows="5"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400"></textarea>
+                </div>
+                <div class="flex items-center justify-end gap-3 pt-2">
+                  <button type="button" onclick="saveDraft()"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-500 hover:bg-slate-50 transition">Save
+                    Draft</button>
+                  <button type="submit"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition">Publish</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </section>
+
+        <section id="page-settings" class="page hidden space-y-8">
+          <section>
+            <p class="uppercase tracking-[6px] text-blue-700 text-xs font-semibold mb-3">Account</p>
+            <h1 class="font-serif text-3xl md:text-4xl text-slate-900">Settings</h1>
+          </section>
+
+          <section class="grid lg:grid-cols-3 gap-5">
+
+            <!-- TABS (mobile: stacked, desktop: sidebar of the settings area) -->
+            <div class="lg:col-span-1 bg-white rounded-2xl shadow-sm border border-slate-100 p-4 h-fit space-y-1">
+              <button onclick="showTab('church')" data-tab="church"
+                class="settings-tab w-full text-left flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition">
+                <i class="ri-building-line"></i> Church Info
+              </button>
+              <button onclick="showTab('account')" data-tab="account"
+                class="settings-tab w-full text-left flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition">
+                <i class="ri-user-line"></i> Admin Account
+              </button>
+              <button onclick="showTab('notifications')" data-tab="notifications"
+                class="settings-tab w-full text-left flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition">
+                <i class="ri-notification-3-line"></i> Notifications
+              </button>
+            </div>
+
+            <div class="lg:col-span-2 space-y-5">
+
+              <!-- CHURCH INFO -->
+              <form id="panel-church"
+                class="settings-panel bg-white rounded-2xl shadow-sm border border-slate-100 p-8 space-y-4"
+                onsubmit="return saveSettings(event, 'Church info')">
+                <h3 class="font-serif text-xl text-slate-900 mb-2">Church Info</h3>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Church Name</label>
+                  <input type="text" value="House Of David"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Address</label>
+                  <input type="text" placeholder="Church address"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Service Day &
+                      Time</label>
+                    <input type="text" value="Sundays, 9:00 AM"
+                      class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                  </div>
+                  <div>
+                    <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Contact Phone</label>
+                    <input type="tel" placeholder="+234..."
+                      class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                  </div>
+                </div>
+                <div class="flex justify-end pt-2">
+                  <button type="submit"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition">Save
+                    Changes</button>
+                </div>
+              </form>
+
+              <!-- ADMIN ACCOUNT -->
+              <form id="panel-account"
+                class="settings-panel hidden bg-white rounded-2xl shadow-sm border border-slate-100 p-8 space-y-4"
+                onsubmit="return saveSettings(event, 'Account')">
+                <h3 class="font-serif text-xl text-slate-900 mb-2">Admin Account</h3>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Full Name</label>
+                  <input type="text" value="Pastor Emmanuel"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Email</label>
+                  <input type="email" placeholder="admin@houseofdavid.org"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div>
+                  <label class="text-xs font-semibold text-slate-500 uppercase tracking-wide">New Password</label>
+                  <input type="password" placeholder="Leave blank to keep current password"
+                    class="mt-1.5 w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-blue-400">
+                </div>
+                <div class="flex justify-end pt-2">
+                  <button type="submit"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition">Save
+                    Changes</button>
+                </div>
+              </form>
+
+              <!-- NOTIFICATIONS -->
+              <form id="panel-notifications"
+                class="settings-panel hidden bg-white rounded-2xl shadow-sm border border-slate-100 p-8 space-y-5"
+                onsubmit="return saveSettings(event, 'Notification preferences')">
+                <h3 class="font-serif text-xl text-slate-900 mb-2">Notifications</h3>
+
+                <label class="flex items-center justify-between py-2 cursor-pointer">
+                  <span class="text-sm text-slate-700">Email me new prayer requests</span>
+                  <input type="checkbox" checked class="w-4 h-4 accent-blue-600">
+                </label>
+                <label class="flex items-center justify-between py-2 cursor-pointer border-t border-slate-50">
+                  <span class="text-sm text-slate-700">Email me new donations</span>
+                  <input type="checkbox" checked class="w-4 h-4 accent-blue-600">
+                </label>
+                <label class="flex items-center justify-between py-2 cursor-pointer border-t border-slate-50">
+                  <span class="text-sm text-slate-700">Email me new blog comments</span>
+                  <input type="checkbox" class="w-4 h-4 accent-blue-600">
+                </label>
+
+                <div class="flex justify-end pt-2">
+                  <button type="submit"
+                    class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition">Save
+                    Changes</button>
+                </div>
+              </form>
+
+            </div>
+
+          </section>
+
+          <!-- TOAST -->
+          <div id="toast"
+            class="hidden fixed bottom-6 right-6 bg-slate-900 text-white text-sm font-medium px-5 py-3 rounded-xl shadow-lg z-50">
+          </div>
+
+        </section>
+
+      </main>
+
+      <footer class="border-t border-slate-200 mt-6">
+        <div
+          class="px-6 md:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-slate-400">
+          <p class="font-serif text-slate-600">House Of David — Admin Dashboard</p>
+          <p>© 2026 House Of David. All rights reserved.</p>
+        </div>
+      </footer>
+
+    </div>
+
+  </div>
+
+<script src="js/dashboard.js"></script>
+</body>
+
+</html>

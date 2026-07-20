@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Prayer Requests | House Of David</title>
+
+  <link href="./output.css" rel="stylesheet">
+
+  <!-- REMIX ICON -->
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- SCROLL REVEAL -->
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+</head>
+
+<body class="bg-white text-slate-800 overflow-x-hidden font-sans">
+
+  <!-- HEADER -->
+
+  <header class="shadow-md bg-white/95 backdrop-blur-md sticky top-0 z-50 transition-all     duration-300">
+
+    <div class="max-w-7xl mx-auto flex justify-between items-center py-5 px-6">
+
+      <!-- LOGO -->
+
+      <div class="flex items-center gap-3 group cursor-pointer">
+
+        <img
+          src="images/logo.png"
+          width="50"
+          alt="House Of David Logo"
+          class="transition duration-500 group-hover:rotate-6 group-hover:scale-110"
+        />
+
+        <span class="font-serif font-bold text-xl tracking-wide text-slate-900">
+          House Of David
+        </span>
+
+      </div>
+
+      <!-- MOBILE BUTTON -->
+
+      <div
+        id="menu-btn"
+        class="block sm:hidden cursor-pointer text-3xl hover:text-blue-600 transition duration-300 text-slate-700"
+      >
+        <i class="ri-menu-3-line"></i>
+      </div>
+
+      <!-- DESKTOP NAV -->
+
+      <div class="hidden sm:flex gap-6 items-center">
+
+        <ul class="flex gap-5 font-medium text-slate-700">
+
+          <li>
+            <a
+              href="index.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="sermons.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Sermons
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="events.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="prayer.html"
+              class="text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Prayer
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="blog.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Blog
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="giving.html"
+              class="hover:text-blue-600 transition duration-300 hover:scale-105 inline-block"
+            >
+              Giving
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+
+    <div
+      id="mobile-menu"
+      class="hidden sm:hidden bg-white border-t border-slate-100 shadow-lg"
+    >
+
+      <ul class="flex flex-col gap-5 p-6 text-center font-medium text-slate-700">
+
+        <li><a href="index.html" class="hover:text-blue-600 transition">Home</a></li>
+        <li><a href="sermons.html" class="text-blue-600 font-semibold">Sermons</a></li>
+        <li><a href="events.html" class="hover:text-blue-600 transition">Events</a></li>
+        <li><a href="prayer.html" class="hover:text-blue-600 transition">Prayer</a></li>
+        <li><a href="blog.html" class="hover:text-blue-600 transition">Blog</a></li>
+        <li><a href="giving.html" class="hover:text-blue-600 transition">Giving</a></li>
+
+      </ul>
+
+    </div>
+
+  </header>
+
+  <!-- MAIN -->
+
+  <main class="bg-white">
+
+    <!-- HERO SECTION -->
+
+    <section
+      class="relative h-[500px] bg-cover bg-center bg-fixed overflow-hidden"
+      style="background-image: url(images/lake.png)"
+    >
+
+      <!-- CINEMATIC DARK OVERLAY -->
+
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/40"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-slate-950/30"></div>
+
+      <!-- CONTENT -->
+
+      <div class="relative h-full flex items-center px-6 md:px-16">
+
+        <div class="max-w-2xl reveal">
+
+          <p class="uppercase tracking-[6px] text-amber-400 text-sm font-semibold mb-5">
+            Pray Without Ceasing
+          </p>
+
+          <h1 class="text-5xl md:text-7xl text-white font-serif leading-tight">
+
+            Prayer Requests
+
+          </h1>
+
+          <!-- UNDERLINE -->
+
+          <div class="w-16 h-1 bg-amber-400 mt-5 mb-7 rounded-full"></div>
+
+          <p class="text-slate-200 text-lg md:text-xl leading-relaxed">
+
+            We believe in the power of prayer. Submit your prayer requests and let us join together in lifting them up to God.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SECTION INTRO -->
+
+    <section class="text-center py-24 px-6 reveal bg-white">
+
+      <p class="uppercase tracking-[4px] text-blue-700 mb-4 font-semibold text-sm">
+
+        Bring It To God
+
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-serif text-slate-900 mb-6">
+
+        Lift Your Burdens In Prayer
+
+      </h2>
+
+      <div class="w-20 h-1 bg-amber-400 mx-auto mb-8 rounded-full"></div>
+
+      <p class="max-w-2xl mx-auto text-slate-600 leading-8 text-lg">
+
+        We believe in the power of prayer. Submit your prayer requests and let us join together in lifting them up to God.
+
+      </p>
+
+    </section>
+
+    <!-- CONTENT SECTION -->
+
+    <section class="bg-slate-50">
+
+      <div class="max-w-7xl mx-auto px-6 py-24 flex flex-col lg:flex-row gap-12">
+
+        <!-- FORM SECTION -->
+
+        <div class="bg-white p-8 md:p-12 rounded-[40px] shadow-2xl border border-slate-100 flex-1 reveal">
+
+          <p class="uppercase tracking-[4px] text-blue-700 text-sm font-semibold mb-4">
+            Submit A Request
+          </p>
+
+          <h2 class="text-3xl md:text-4xl font-serif text-slate-900 mb-3">
+
+            Submit Your Prayer Request
+
+          </h2>
+
+          <div class="w-16 h-1 bg-amber-400 mt-4 mb-6 rounded-full"></div>
+
+          <p class="text-slate-600 leading-7 max-w-xl mb-8">
+
+            Share your prayer requests with our community and let us join you in lifting them up to God.
+
+          </p>
+
+          <!-- FORM -->
+
+          <form action="/submit-prayer-request" method="POST" class="space-y-6">
+
+            <!-- NAME -->
+
+            <div>
+
+              <label
+                for="name"
+                class="block text-slate-700 font-medium mb-2"
+              >
+
+                Your Name
+
+              </label>
+
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                class="w-full border border-slate-200 rounded-2xl py-3 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300"
+              >
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div>
+
+              <label
+                for="email"
+                class="block text-slate-700 font-medium mb-2"
+              >
+
+                Your Email
+
+              </label>
+
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                class="w-full border border-slate-200 rounded-2xl py-3 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300"
+              >
+
+            </div>
+
+            <!-- TEXTAREA -->
+
+            <div>
+
+              <label
+                for="prayer-request"
+                class="block text-slate-700 font-medium mb-2"
+              >
+
+                Prayer Request
+
+              </label>
+
+              <textarea
+                id="prayer-request"
+                name="prayer-request"
+                rows="6"
+                placeholder="Type your prayer request here..."
+                class="w-full border border-slate-200 rounded-2xl py-4 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300 placeholder:text-slate-400 resize-none"
+              ></textarea>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button
+              type="submit"
+              class="bg-blue-600 text-white py-3.5 px-9 rounded-full hover:bg-blue-700 hover:scale-105 transition duration-300 shadow-lg font-semibold"
+            >
+
+              Submit Prayer Request
+
+            </button>
+
+          </form>
+
+          <!-- NOTE -->
+
+          <p class="text-sm mt-6 text-slate-500 italic">
+
+            The details of your request are confidential and will only be shared with our prayer team.
+
+          </p>
+
+        </div>
+
+        <!-- RECENT REQUESTS -->
+
+        <div class="flex-1 reveal">
+
+          <p class="uppercase tracking-[4px] text-blue-700 text-sm font-semibold mb-4">
+            Standing Together
+          </p>
+
+          <h2 class="text-3xl md:text-4xl font-serif text-slate-900 mb-3">
+
+            Recent Prayer Requests
+
+          </h2>
+
+          <div class="w-16 h-1 bg-amber-400 mt-4 mb-10 rounded-full"></div>
+
+          <div class="space-y-6">
+
+            <!-- ITEM -->
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-500 hover:-translate-y-2 border border-slate-100">
+
+              <h5 class="font-serif font-bold text-xl mb-2 text-slate-900">
+
+                Prayer of Healing
+
+              </h5>
+
+              <p class="text-slate-600 leading-relaxed">
+
+                Please pray for my grandmother's recovery.
+
+              </p>
+
+              <p class="text-sm text-slate-400 mt-3">
+
+                May 11, 2024
+
+              </p>
+
+            </div>
+
+            <!-- ITEM -->
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-500 hover:-translate-y-2 border border-slate-100">
+
+              <h5 class="font-serif font-bold text-xl mb-2 text-slate-900">
+
+                Prayer for Family
+
+              </h5>
+
+              <p class="text-slate-600 leading-relaxed">
+
+                Pray for unity and love in our family.
+
+              </p>
+
+              <p class="text-sm text-slate-400 mt-3">
+
+                May 28, 2024
+
+              </p>
+
+            </div>
+
+            <!-- ITEM -->
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-500 hover:-translate-y-2 border border-slate-100">
+
+              <h5 class="font-serif font-bold text-xl mb-2 text-slate-900">
+
+                Prayer for Job Search
+
+              </h5>
+
+              <p class="text-slate-600 leading-relaxed">
+
+                I'm looking for a new job opportunity. Please pray for guidance.
+
+              </p>
+
+              <p class="text-sm text-slate-400 mt-3">
+
+                December 11, 2025
+
+              </p>
+
+            </div>
+
+            <!-- ITEM -->
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-500 hover:-translate-y-2 border border-slate-100">
+
+              <h5 class="font-serif font-bold text-xl mb-2 text-slate-900">
+
+                Prayer for Peace
+
+              </h5>
+
+              <p class="text-slate-600 leading-relaxed">
+
+                Lord, we ask for Your peace in our hearts and in our community.
+
+              </p>
+
+              <p class="text-sm text-slate-400 mt-3">
+
+                August 19, 2025
+
+              </p>
+
+            </div>
+
+            <!-- ITEM -->
+
+            <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-2xl transition duration-500 hover:-translate-y-2 border border-slate-100">
+
+              <h5 class="font-serif font-bold text-xl mb-2 text-slate-900">
+
+                Prayer for Guidance
+
+              </h5>
+
+              <p class="text-slate-600 leading-relaxed">
+
+                I'm seeking guidance in my career decisions.
+
+              </p>
+
+              <p class="text-sm text-slate-400 mt-3">
+
+                June 17, 2026
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- BUTTON -->
+
+          <button
+            class="mt-10 border-2 border-blue-600 text-blue-600 py-3 px-7 rounded-full hover:bg-blue-600 hover:text-white transition duration-300 hover:scale-105 font-medium"
+          >
+
+            View All Prayer Requests
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+ <!-- FOOTER -->
+
+  <footer class="bg-gradient-to-r from-blue-600 to-blue-700 text-white pt-20 pb-8">
+
+  <div class="max-w-7xl mx-auto px-8">
+
+    <!-- TOP FOOTER -->
+    <div class="grid md:grid-cols-4 gap-14 border-b border-white/10 pb-16">
+
+      <!-- BRAND -->
+      <div>
+
+        <div class="flex items-center gap-3 mb-6">
+
+          <img src="images/logo.png" class="w-12" alt="logo">
+
+          <h2 class="font-serif text-2xl font-bold">
+            House Of David
+          </h2>
+
+        </div>
+
+        <p class="text-blue-50 leading-8 mb-6">
+          Raising believers grounded in prayer, worship,
+          and the Word of God through fellowship,
+          discipleship, and kingdom service.
+        </p>
+
+        <!-- SOCIALS -->
+        <div class="flex gap-4">
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-instagram-line text-amber-400"></i>
+
+          </a>
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-youtube-line text-amber-400"></i>
+
+          </a>
+
+          <a href="#"
+          class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition">
+
+            <i class="ri-facebook-circle-line text-amber-400"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Quick Links
+        </h3>
+
+        <ul class="space-y-4 text-blue-50">
+
+          <li>
+            <a href="index.html" class="hover:text-white transition">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="sermons.html" class="hover:text-white transition">
+              Sermons
+            </a>
+          </li>
+
+          <li>
+            <a href="events.html" class="hover:text-white transition">
+              Events
+            </a>
+          </li>
+
+          <li>
+            <a href="prayer.html" class="hover:text-white transition">
+              Prayer Requests
+            </a>
+          </li>
+
+          <li>
+            <a href="giving.html" class="hover:text-white transition">
+              Giving
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Contact Us
+        </h3>
+
+        <div class="space-y-5 text-blue-50">
+
+          <div class="flex gap-4">
+
+            <i class="ri-map-pin-line text-xl text-amber-400"></i>
+
+            <p>
+              Ebonyi State, Nigeria
+            </p>
+
+          </div>
+
+          <div class="flex gap-4">
+
+            <i class="ri-phone-line text-xl text-amber-400"></i>
+
+            <p>
+              +234 800 000 0000
+            </p>
+
+          </div>
+
+          <div class="flex gap-4">
+
+            <i class="ri-mail-line text-xl text-amber-400"></i>
+
+            <p>
+              info@houseofdavid.org
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div>
+
+        <h3 class="font-serif text-xl font-semibold mb-6 text-white">
+          Stay Connected
+        </h3>
+
+        <p class="text-blue-50 mb-6 leading-7">
+          Subscribe to receive updates,
+          devotionals, and latest sermons.
+        </p>
+
+        <form id="newsletter-form" class="space-y-4">
+
+    <input
+        id="newsletter-email"
+        type="email"
+        placeholder="Enter your email"
+        class="w-full p-4 rounded-2xl bg-white/10 border border-white/10 text-white placeholder:text-blue-100 focus:outline-none focus:ring-2 focus:ring-amber-400"
+    >
+
+    <button
+        type="submit"
+        class="w-full bg-white hover:bg-slate-100 hover:scale-105 text-slate-900 transition py-4 rounded-full font-semibold tracking-wide">
+
+        SUBSCRIBE
+
+    </button>
+
+</form>
+
+<p id="newsletter-message" class="text-center mt-4 text-sm"></p>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM BAR -->
+
+    <div class="flex flex-col md:flex-row justify-between items-center pt-8 text-blue-50 text-sm">
+
+      <p>
+        © 2026 House Of David. All rights reserved.
+      </p>
+
+      <div class="flex gap-6 mt-4 md:mt-0">
+
+        <a href="#" class="hover:text-white transition">
+          Privacy Policy
+        </a>
+
+        <a href="#" class="hover:text-white transition">
+          Terms
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+ <script src="js/common/ui.js"></script>
+
+</body>
+
+</html>

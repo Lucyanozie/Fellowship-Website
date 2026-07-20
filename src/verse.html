@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Verse Of The Day | House Of David Missions</title>
+
+  <link href="./output.css" rel="stylesheet">
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+</head>
+
+<body class="overflow-x-hidden bg-white text-slate-800 font-sans">
+
+  <!-- VERSE OF THE DAY -->
+
+  <section class="py-28 px-6 bg-gradient-to-b from-slate-50 to-white min-h-screen flex items-center">
+
+    <div class="max-w-3xl mx-auto bg-white border border-slate-100 rounded-[40px] shadow-2xl px-8 md:px-16 py-16 text-center">
+
+      <p class="uppercase tracking-[6px] text-blue-600 text-sm font-semibold mb-3">
+        Verse Of The Day
+      </p>
+
+      <p id="verse-date" class="text-slate-400 text-sm mb-10"></p>
+
+      <i class="ri-double-quotes-l text-4xl text-amber-400 mb-4 inline-block"></i>
+
+      <p id="verse-text" class="font-serif text-2xl md:text-4xl leading-snug text-slate-900 mb-8">
+        Loading today's verse...
+      </p>
+
+      <div class="w-16 h-1 bg-amber-400 mx-auto mb-6 rounded-full"></div>
+
+      <p id="verse-ref" class="text-blue-600 font-semibold tracking-wide"></p>
+
+      <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
+
+        <a
+          href="sermons.html"
+          class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3.5 rounded-full font-medium transition duration-300 hover:scale-105 shadow-md hover:shadow-xl"
+        >
+          Explore Sermons
+        </a>
+
+        <button
+          onclick="copyVerse()"
+          class="border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-8 py-3.5 rounded-full font-medium transition duration-300 hover:scale-105 flex items-center gap-2"
+        >
+          <i class="ri-share-line"></i>
+          <span id="copy-label">Copy Verse</span>
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <script>
+    // A small rotating set of verses — shows a different one each day of the year.
+    const verses = [
+      { text: "Trust in the Lord with all your heart and lean not on your own understanding.", ref: "Proverbs 3:5" },
+      { text: "For where two or three gather in my name, there am I with them.", ref: "Matthew 18:20" },
+      { text: "I can do all things through Christ who strengthens me.", ref: "Philippians 4:13" },
+      { text: "The Lord is my shepherd; I shall not want.", ref: "Psalm 23:1" },
+      { text: "Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.", ref: "Joshua 1:9" },
+      { text: "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a future.", ref: "Jeremiah 29:11" },
+      { text: "Come to me, all you who are weary and burdened, and I will give you rest.", ref: "Matthew 11:28" },
+      { text: "And we know that in all things God works for the good of those who love him.", ref: "Romans 8:28" },
+      { text: "The Lord is my light and my salvation; whom shall I fear?", ref: "Psalm 27:1" },
+      { text: "Cast all your anxiety on him because he cares for you.", ref: "1 Peter 5:7" },
+      { text: "But those who hope in the Lord will renew their strength. They will soar on wings like eagles.", ref: "Isaiah 40:31" },
+      { text: "This is the day that the Lord has made; let us rejoice and be glad in it.", ref: "Psalm 118:24" },
+    ];
+
+    const now = new Date();
+    const start = new Date(now.getFullYear(), 0, 0);
+    const dayOfYear = Math.floor((now - start) / 86400000);
+    const verse = verses[dayOfYear % verses.length];
+
+    document.getElementById('verse-text').textContent = `"${verse.text}"`;
+    document.getElementById('verse-ref').textContent = `— ${verse.ref}`;
+    document.getElementById('verse-date').textContent = now.toLocaleDateString('en-US', {
+      weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+    });
+
+    function copyVerse() {
+      const full = `"${verse.text}" — ${verse.ref}`;
+      navigator.clipboard.writeText(full).then(() => {
+        const label = document.getElementById('copy-label');
+        label.textContent = 'Copied!';
+        setTimeout(() => label.textContent = 'Copy Verse', 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>
